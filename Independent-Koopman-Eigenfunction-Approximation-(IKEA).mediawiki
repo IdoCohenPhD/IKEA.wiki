@@ -1,4 +1,4 @@
-'''Independent Koopman Eigenfunction Approximation''' ('''IKEA''') is a data-driven method for reconstructing a nonlinear dynamical system's governing vector field from sampled trajectories. It was introduced by Ido Cohen alongside [[Koopman Regularization]].
+'''Independent Koopman Eigenfunction Approximation''' ('''IKEA''') is a data-driven method for reconstructing a nonlinear dynamical system's governing vector field from sampled trajectories. It was introduced by Ido Cohen alongside [[Koopman Regularization|https://github.com/IdoCohenPhD/KR/wiki/Koopman-Regularization]].
 
 == Method ==
 
