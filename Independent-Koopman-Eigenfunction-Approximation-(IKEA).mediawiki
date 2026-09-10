@@ -42,3 +42,4 @@ Unlike Koopman Regularization, which uses vector-field samples, IKEA uses state 
 == References ==
 
 <references />
+* Cohen, I. (2026). ''[https://arxiv.org/pdf/2403.11302 Koopman Regularization and Independent Koopman Eigenfunction Approximation]''. arXiv:2403.11302.
