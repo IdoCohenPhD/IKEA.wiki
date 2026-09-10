@@ -9,7 +9,7 @@ IKEA learns a functionally independent set of '''unit velocity measurements''' (
 
 $$m_j(x_{s'}^o)-m_j(x_s^o)=t_{s'}^o-t_s^o.$$
 
-The learned measurements define coordinates from which the vector field can be reconstructed.<ref name="Cohen2026" />
+The learned measurements define coordinates from which the vector field can be reconstructed.
 
 == Geometric constraint ==
 
@@ -20,7 +20,7 @@ $$\sum_{\substack{j=1 \ j\ne k}}^{K}
 {\left|\nabla m_k(x_s^o)\right|\left|\nabla m_j(x_s^o)\right|}
 \leq\delta<1.$$
 
-The condition bounds the total normalized alignment between one measurement gradient and all others. Derived from the Gershgorin circle theorem, it is sufficient to ensure that the UVM Jacobian has full rank and therefore that the learned measurements are functionally independent.<ref name="Cohen2026" />
+The condition bounds the total normalized alignment between one measurement gradient and all others. Derived from the Gershgorin circle theorem, it is sufficient to ensure that the UVM Jacobian has full rank and therefore that the learned measurements are functionally independent.
 
 
 
@@ -33,12 +33,10 @@ $$F(m)=\max\left\{\max_{k,s,o} \left(\sum_{\substack{j=1 , j\ne k}}^{K} \frac{\l
 
 == Reported results ==
 
-In the paper's nonlinear two-dimensional trajectory-reconstruction benchmark, IKEA reported lower error than DMD and EDMD at all tested noise levels. It also outperformed SINDy once noise was added; SINDy had slightly lower error only with clean data.<ref name="Cohen2026" />
-
+In the paper's nonlinear two-dimensional trajectory-reconstruction benchmark, IKEA reported lower error than DMD and EDMD at all tested noise levels. It also outperformed SINDy once noise was added; SINDy had slightly lower error only with clean data.
 == Scope ==
 
-Unlike Koopman Regularization, which uses vector-field samples, IKEA uses state observations paired with their sampling times. The method assumes smooth dynamics in regions without equilibria, singular points, closed or recurrent orbits.<ref name="Cohen2026" />
-
+Unlike Koopman Regularization, which uses vector-field samples, IKEA uses state observations paired with their sampling times. The method assumes smooth dynamics in regions without equilibria, singular points, closed or recurrent orbits.
 == References ==
 
 <references />
