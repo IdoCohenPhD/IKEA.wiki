@@ -13,7 +13,7 @@ The learned measurements define coordinates from which the vector field can be r
 
 == Geometric constraint ==
 
-IKEA requires the learned UVMs to be functionally independent. At every sampled state <math>x_s^o</math>, and for every <math>k\in{1,\ldots,K}</math>, their gradients must satisfy:
+IKEA requires the learned UVMs to be functionally independent. At every sampled state $x_s^o$, and for every $k\in{1,\ldots,K}$, their gradients must satisfy:
 
 $$\sum_{\substack{j=1 \ j\ne k}}^{K}
 \frac{\left|\left\langle\nabla m_k(x_s^o),\nabla m_j(x_s^o)\right\rangle\right|}
